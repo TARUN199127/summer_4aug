@@ -13,3 +13,10 @@ p {
   color: #555;
 }
 
+img {
+  display: block;
+  margin-top: 20px;
+  max-width: 100%;
+  height: auto;
+}
+
